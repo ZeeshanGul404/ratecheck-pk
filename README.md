@@ -3,7 +3,7 @@
 Live currency, crypto and gold rates in Pakistani Rupees, with a converter,
 price charts and price alerts.
 
-**Live demo:** TODO: add Vercel URL after deploying.
+**Live demo:**  https://ratecheck-pk-smoky.vercel.app
 
 ## Features
 
